@@ -1,0 +1,16 @@
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\bin\Debug\Sprint1.exe.config
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\bin\Debug\Sprint1.exe
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\bin\Debug\Sprint1.pdb
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.csproj.AssemblyReference.cache
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\MainWindow.g.cs
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\App.g.cs
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1_MarkupCompile.cache
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1_MarkupCompile.lref
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\MainWindow.baml
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.g.resources
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.Properties.Resources.resources
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.csproj.GenerateResource.cache
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.csproj.CoreCompileInputs.cache
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.exe
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.pdb
+C:\Users\Eduardo\source\repos\Sprint1\Sprint1\obj\Debug\Sprint1.exe.config
